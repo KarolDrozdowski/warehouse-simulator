@@ -1,0 +1,5 @@
+DB_NAME = 'magazyn'
+DB_USER = 'postgres'
+DB_PASSWORD = 'ciasto'
+DB_HOST = 'localhost'
+DB_PORT = '5432'
